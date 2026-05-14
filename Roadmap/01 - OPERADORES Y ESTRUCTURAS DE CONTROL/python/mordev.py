@@ -52,4 +52,6 @@ print (f"my_number is My_number is  my_new_number {my_number is  my_new_number}"
 print(f"my_number is My_number is  my_new_number {my_number is not my_new_number}")
 
 #operadores de pertenencia
+print (f"'a'in'david' = {'a' in 'david' }")
+print (f"'a'not in'david' = {'a' not in 'david' }")
 
