@@ -55,3 +55,12 @@ print(f"my_number is My_number is  my_new_number {my_number is not my_new_number
 print (f"'a'in'david' = {'a' in 'david' }")
 print (f"'a'not in'david' = {'a' not in 'david' }")
 
+# operadores de bit
+a = 10
+b = 3
+print (f"AND: 10 & 3 = {10 & 3}") # 1010 & 0011 = 0010
+print (f"OR: 10 | 3 = {10 | 3}") # 1010 | 0011 = 1011
+print (f"XOR: 10 ^ 3 = {10 ^ 3}") # 1010 ^ 0011 = 1001
+print (f"NOT: ~10 = {~10}") # NOT cambia el bit de 1 a 0 y viceversa
+print (f"desplazamiento a la izquierda: 10 << 3 = {10 << 3}") # desplaza los bits a la izquierda
+print (f"desplazamiento a la derecha: 10 >> 3 = {10 >> 3}") # desplaza los bits a la derecha
